@@ -33,6 +33,7 @@ extern uint16_t          dpi_array[];
 enum ploopy_keycodes {
     DPI_CONFIG = QK_KB_0,
     DRAG_SCROLL,
+    LAYER_DRAG
 };
 
 bool encoder_update_user(uint8_t index, bool clockwise);
